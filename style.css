@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    color: #333;
+    line-height: 1.6;
+    padding: 30px;
+    background-color: rgb(8, 122, 221);
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 25px;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+#form {
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+    padding: 35px 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+#fullForm {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 18px 25px;
+    align-items: center;
+}
+
+#fullForm label {
+    font-weight: 600;
+    font-size: 15px;
+    color: #2c3e50;
+    text-align: right;
+    padding-right: 10px;
+}
+
+#fullForm input:not([type="checkbox"]):not([type="radio"]),
+#fullForm select,
+#fullForm textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    background-color: #fdfdfd;
+    transition: 0.3s;
+    resize: none;
+}
+
+#fullForm input:focus,
+#fullForm select:focus,
+#fullForm textarea:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 6px rgba(52, 152, 219, 0.3);
+}
+
+.password-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.image-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#imageUpload {
+    border: 1px dashed #3498db;
+    background-color: #f9fcff;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 200px;
+}
+
+#imagePreview {
+    width: 150px;
+    height: 200px;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    display: none;
+    object-fit: cover;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.add {
+    grid-column: 2;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #2c3e50;
+    margin-top: 4px;
+}
+
+
+#fullForm input[type="checkbox"] {
+    width: auto;
+    padding: 0;
+    margin: 0;
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.same-address-container {
+    grid-column: 2;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #2c3e50;
+    margin-top: -8px;
+}
+
+.same-address-container input[type="checkbox"] {
+    transform: scale(1.1);
+    cursor: pointer;
+    padding: 0%;
+    margin: 0%;
+}
+
+.radio-container {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.radio-container label {
+    font-weight: 500;
+    color: #444;
+    cursor: pointer;
+}
+
+#fullForm input[type="radio"] {
+    width: auto;
+    padding: 0;
+    margin-right: 6px;
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.show-pass {
+    font-size: 13px;
+    color: #555;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+}
+
+#sub {
+    grid-column: 1 / span 2;
+    background-color: #3498db !important;
+    color: white !important;
+    font-size: 18px;
+    font-weight: 600;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+    margin-top: 10px;
+}
+
+#sub:hover {
+    background-color: #2980b9 !important;
+    transform: scale(1.02);
+}
+
+.error {
+    grid-column: 2;
+    font-size: 13px;
+    color: red;
+    font-weight: 500;
+    margin-top: -5px;
+    margin-bottom: 5px;
+}
+
+@media (max-width: 768px) {
+    #fullForm {
+        grid-template-columns: 1fr;
+    }
+
+    #fullForm label {
+        text-align: left;
+        padding-right: 0;
+    }
+
+    .image-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #form {
+        padding: 20px;
+    }
+
+    #imagePreview {
+        width: 120px;
+        height: 160px;
+    }
+
+    .add {
+        grid-column: 1;
+    }
+
+    .error {
+        grid-column: 1;
+    }
+}

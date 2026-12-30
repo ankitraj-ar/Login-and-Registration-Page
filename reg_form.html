@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section id="form">
+        <h1>Registration Form</h1>
+        <form id="fullForm" method="post">
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter Your Name" required>
+
+            <label for="gender">Select Gender:</label>
+            <select id="gender" name="gender" required>
+                <option value="">-- Select --</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="na">Rather Not Say</option>
+            </select>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="Enter Email Address" required>
+
+            <label for="p">Password:</label>
+            <div class="password-container">
+                <input type="password" id="p" name="password" placeholder="Enter Password" required>
+                <label class="show-pass">
+                    <input type="checkbox" onclick="togglePassword('p')"> Show Password
+                </label>
+            </div>
+
+            <label for="cp">Confirm Password:</label>
+            <div class="password-container">
+                <input type="password" id="cp" name="confirm_password" placeholder="Confirm Password" required>
+                <label class="show-pass">
+                    <input type="checkbox" onclick="togglePassword('cp')"> Show Password
+                </label>
+            </div>
+            <span id="msg" class="error"></span>
+
+            <label for="imageUpload">Upload Your Image:</label>
+            <div class="image-container">
+                <input type="file" id="imageUpload" name="imageUpload" accept="image/*" required>
+                <img id="imagePreview" alt="Image Preview">
+            </div>
+
+            <label for="cn">Contact No.:</label>
+            <input type="tel" id="cn" name="contact" pattern="[0-9]{10}" minlength="10" maxlength="10"
+                placeholder="10-digit number" required>
+            <span id="cnt" class="error"></span>
+
+            <label for="wn">WhatsApp No.:</label>
+            <input type="tel" id="wn" name="whatsapp" pattern="[0-9]{10}" minlength="10" maxlength="10"
+                placeholder="10-digit number" required>
+            <span id="wnt" class="error"></span>
+
+            <label for="adh">Aadhaar No.:</label>
+            <input type="text" id="adh" name="aadhaar" pattern="[2-9]{1}[0-9]{11}" minlength="12" maxlength="12"
+                placeholder="12-digit Aadhaar" required>
+            <span id="adhmsg" class="error"></span>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <label for="ra">Residential Address:</label>
+            <textarea rows="5" id="ra" name="residential" placeholder="Enter Residential Address" required></textarea>
+
+            <label for="pa">Permanent Address:</label>
+            <textarea rows="5" id="pa" name="permanent" placeholder="Enter Permanent Address" required></textarea>
+
+            <div class="same-address-container">
+                <input type="checkbox" id="sameAddress">
+                <label for="sameAddress">Same as Residential Address</label>
+            </div>
+
+
+
+            <label for="service">What Service Do You Provide:</label>
+            <input type="text" id="service" name="service" placeholder="e.g. Plumbing, Carpentry" required>
+
+            <label for="tools">Do You Have Your Own Tools?</label>
+            <select id="tools" name="tools" required>
+                <option value="">-- Select --</option>
+                <option value="y">Yes</option>
+                <option value="n">No</option>
+            </select>
+
+            <label>Do You Have Any Prior Experience?</label>
+            <div class="radio-container">
+                <label><input type="radio" name="experience" value="Yes" required> Yes</label>
+                <label><input type="radio" name="experience" value="No" required> No</label>
+            </div>
+
+            <label for="expe">If Yes, How many Years/Months:</label>
+            <input type="text" id="expe" name="expe" placeholder="e.g. 2 Years or 6 Months">
+
+            <input type="submit" id="sub" value="Submit">
+
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
